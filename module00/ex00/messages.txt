@@ -1,0 +1,94 @@
+Massage 1
+
+- Tool used: ChatGPT.
+
+- Original prompt: Write me an email for my boss.
+
+- Result: The AI asked me for clarification about the purpose of the email, the recipient, and the information I wanted to communicate. It couldn't write a relevant email because I hadn't provided enough context.
+
+- Improved prompt: Iam a Project Manager at Lumio, a 40-person company that manufactures lamps and light fittings. Our company is moving its headquarters from Light City to Magrathea in five weeks, and I have decided to move with the company.
+
+I want to send a professional email to my manager Marek asking for clarification about the relocation arrangements.
+
+Please ask him about:
+- The exact date and time of the move.
+- What employees need to prepare before relocating.
+- What relocation expenses or arrangements will be covered by the company.
+- Any important deadlines or instructions employees should know.
+
+Write a polite, professional, and concise email with a clear subject line.
+
+- Result: The AI generated a professional email addressed to Marek, asking for clarification about the company's relocation. It included the moving date and time, employee preparations, company covered expenses, and important deadlines.
+
+- What made the difference:
+The improved prompt provided specific context about my role, company, relocation situation, recipient, and the information I needed, allowing the AI to generate a relevant and complete email.
+
+Massage 2
+
+- Tool used: ChatGPT
+- Original prompt: dinner idea
+- Result: ChatGPT suggested several dinner ideas, including creamy chicken and rice, kofta with potatoes, chicken fajita wraps, salmon rice bowls, and chicken soup. It also asked about my food preferences, cooking time, and preferred main ingredient.
+
+- Improved prompt:
+I am a Project Manager at Lumio, and my family and I are moving from Light City to Magrathea in five weeks. I live with my partner and our two children, aged 9 and 6.
+
+We are currently busy preparing for the relocation and packing moving boxes, so I need a quick and easy dinner idea for my family of four.
+
+Suggest three balanced, family-friendly dinner options that:
+
+-Take no more than 30 minutes to prepare.
+
+-Use simple and easily available ingredients.
+
+-Are suitable for both adults and children.
+
+-Require minimal preparation and cleanup.
+
+For each option, provide the dish name, main ingredients, preparation time, and a brief description of how to prepare it.
+
+Recommend the best option for our situation.
+
+- Result:ChatGPT suggested three quick, family friendly dinner options: one pan chicken and vegetable rice, chicken and cheese wraps, and Mediterranean tuna pasta. It recommended the one pan chicken and vegetable rice as the best choice because it requires minimal cleanup, uses simple ingredients, and is suitable for a busy moving week.
+
+- What made the difference: The improved prompt provided information about my family, the upcoming relocation, cooking time, and meal preferences, allowing the AI to generate practical and personalized dinner suggestions instead of generic ideas.
+
+Massage 3
+
+- Tool used: ChatGPT
+- Original prompt: explain pensions
+
+- Result:A pension is money that a person receives regularly after retiring from work. It is designed to provide financial support when someone is no longer working or earning a salary.
+
+The response explains:
+1. How pensions work.
+2. Types of pensions.
+3. Why pensions are important.
+4. Pension vs. salary.
+5. The Jordanian Social Security Corporation (SSC).
+6. A multiple-choice question to check understanding.
+
+- Improved prompt:Explain what a pension is to a 9-year-old child.
+
+The child has asked why their grandmother doesn't work anymore.
+
+Use simple words and a warm, friendly tone. Explain:
+- Why people stop working when they get older.
+- What retirement means.
+- What a pension is and where the money comes from.
+- How a pension helps their grandmother pay for things she needs.
+
+Use a simple everyday example or comparison that a child can understand.
+
+Keep the explanation short, reassuring, and age-appropriate. Avoid complicated financial terms.
+
+- Result: The improved response explained that people may stop working when they get older, which is called retirement.
+
+It explained that a pension is money people receive regularly after retirement, using a piggy bank comparison to make the concept easier for a child to understand.
+
+It also explained how Grandma uses her pension to pay for food, clothes, electricity, and medicine, while enjoying more free time.
+
+- What made the difference: The improved prompt clearly identified the target audience, the child's age, and the situation involving their grandmother.
+
+It also specified the tone, required information, and a simple comparison.
+
+As a result, the answer became more personal, friendly, shorter, and easier for a 9-year-old child to understand.
